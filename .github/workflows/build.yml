@@ -1,0 +1,16 @@
+name: plar
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Check runner
+        run: |
+          nproc
+          free -h
+          df -h
+          lscpu
